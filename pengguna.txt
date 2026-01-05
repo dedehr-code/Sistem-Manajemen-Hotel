@@ -1,0 +1,10 @@
+PEMILIK|OWNER|CEO|admin@hotelparadise.com|081234567890|admin123|1
+PEGAWAI|PG001|Dede|dede09@gmail.com|081270257163|2400018171|1|Front Office|Pagi|3500000|0
+PELANGGAN|P001|Hermawan|hermawan@gmail.com|081278901|111111|1|Ringroad|0|0
+PELANGGAN|P003|Fadhil|fadhil@gmail.com|081234567890|fadhil123|1|Jl. Kenanga|0|0
+PELANGGAN|3174051234567890|Diky Alfiansyah|diky@test.com|081234567890|diky123|1|Jl. Merdeka No. 123|0|0
+PELANGGAN|3275081995060001|Siti Nurhaliza|siti@test.com|081298765432|siti123|1|Jl. Sudirman No. 45|0|0
+PELANGGAN|3374021988120002|Budi Santoso|budi@test.com|081387654321|budi123|1|Jl. Asia Afrika No. 78|0|0
+PELANGGAN|3573012000030003|Rina Wijaya|rina@test.com|081476543210|rina123|1|Jl. Thamrin No. 99|0|0
+PELANGGAN|3671051997080004|Ahmad Fauzi|ahmad@test.com|081565432109|ahmad123|1|Jl. Gatot Subroto No. 12|0|0
+PELANGGAN|1234567890987654|Dede Hermawan|dede123@gmail.com|081270257163|123456|1|Jalimbar|0|0
